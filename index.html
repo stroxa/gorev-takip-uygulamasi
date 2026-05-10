@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Üretkenlik</title>
+    <meta name="description" content="Kişisel üretkenlik ve görev yönetimi uygulaması">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">✦</span>
+            <span class="brand-text">Kişisel Üretkenlik</span>
+        </div>
+        <div class="nav-menu">
+            <a href="#" class="nav-item active" data-page="home">
+                <span class="nav-icon">🏠</span>
+                <span>Ana Sayfa</span>
+            </a>
+            <a href="#" class="nav-item" data-page="calendar">
+                <span class="nav-icon">📅</span>
+                <span>Takvim</span>
+            </a>
+            <a href="#" class="nav-item" data-page="notes">
+                <span class="nav-icon">📝</span>
+                <span>Notlar</span>
+            </a>
+            <a href="#" class="nav-item" data-page="tasks">
+                <span class="nav-icon">✅</span>
+                <span>Görevler</span>
+            </a>
+            <a href="#" class="nav-item" data-page="mindmap">
+                <span class="nav-icon">🧠</span>
+                <span>Kavram Haritası</span>
+            </a>
+        </div>
+        <div class="nav-file-area">
+            <button id="file-status-badge" class="nav-item file-status disconnected" title="Dosya bağlı değil">
+                <span class="file-status-dot"></span>
+                <span class="file-status-name">Bağlı değil</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- File Setup Modal -->
+    <div class="file-setup-overlay" id="file-setup-overlay">
+        <div class="file-setup-modal">
+            <div class="file-setup-header">
+                <h2>Veri Dosyası</h2>
+                <p>Verilerinizi taşınabilir bir JSON dosyasında saklayın. Farklı bilgisayarlara dosyayı kopyalayarak verilerinize her yerden ulaşın.</p>
+            </div>
+            <div class="file-setup-actions">
+                <button class="file-setup-btn primary" id="file-setup-new">
+                    <span class="file-setup-btn-icon">✦</span>
+                    <span class="file-setup-btn-title">Yeni Başla</span>
+                    <span class="file-setup-btn-desc">Boş bir app-data.json oluştur</span>
+                </button>
+                <button class="file-setup-btn secondary" id="file-setup-open">
+                    <span class="file-setup-btn-icon">📂</span>
+                    <span class="file-setup-btn-title">Mevcut Dosyayı Aç</span>
+                    <span class="file-setup-btn-desc">Daha önce kaydedilen JSON dosyasını yükle</span>
+                </button>
+            </div>
+            <div class="file-setup-footer">
+                <button class="file-setup-skip" id="file-setup-skip">Şimdilik atla (yalnızca tarayıcıda sakla)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="modal">
+            <div class="modal-header">
+                <h2 id="modal-title">Modal</h2>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content -->
+            </div>
+            <div class="modal-footer" id="modal-footer">
+                <button class="btn btn-secondary" id="modal-cancel">İptal</button>
+                <button class="btn btn-primary" id="modal-confirm">Kaydet</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/quotes.js"></script>
+    <script src="assets/js/calendar.js"></script>
+    <script src="assets/js/notes.js"></script>
+    <script src="assets/js/tasks.js"></script>
+    <script src="assets/js/widgets.js"></script>
+    <script src="assets/js/mindmap.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
